@@ -1,0 +1,156 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+body{
+    margin: 4px;
+    
+}
+
+
+h1{
+    text-align: center;
+    margin: 50px;
+    font-style: italic;
+    color: lime;
+    text-shadow: 5px 5px 10px greenyellow;
+    
+}
+
+div{
+    display: flex;
+    justify-content: center;
+}
+table{
+    border-collapse: collapse;
+    width: 40%;
+    padding: 50px;
+    color: rgb(17, 120, 255);
+}
+
+th, td{
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: center;
+}
+th{
+    background-color: chartreuse;
+    color: rgb(255, 9, 9);
+    font-weight: 900;
+}
+.input-info{
+    margin: 20px;
+
+    
+}
+section{
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+input::placeholder{
+    color: #51ff00;
+    font-style: oblique;
+}
+
+input{
+   color: chartreuse;
+    border: none;
+    outline: none;
+    border: 1px solid greenyellow;
+    margin: 5px;
+    border-radius: 5px;
+    padding: 10px;
+}
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button{
+        -webkit-appearance: none;
+        margin: 0;
+    }
+    button{
+        color: rgb(255, 2, 2);
+        font-size: 16px;
+        font-weight: 900;
+        background-color: #51ff00;
+        border-radius: 5px;
+        
+    }
+    button:active{
+        background-color: #020000;
+    }
+    @keyframes piscar{
+        0%{ opacity: 1;}
+        50%{ opacity: 0;}
+        100%{ opacity: 1;}
+    }
+
+    #resultado-dieta{
+        text-align: center;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 50vw;
+        max-width: 400px;
+        color: #51ff00;
+        height: 50vh;
+        transition: all 0.3s ease-in;
+        border-radius: 45px;
+        margin: auto;
+       
+
+    }
+
+    .section-active h3{
+        animation: piscar 0.3s ease-in-out infinite;
+        animation-duration: 0.4s;
+        animation-iteration-count: 6;
+        color: blue;
+    }
+
+    .section-active{
+        display: block !important;
+        background-color: black;
+        color: #51ff00;
+        padding: 20px;
+    }
+    
+    @media (min-width: 768px) {
+    .section-active {
+        width: 400px; /* No PC, ele não fica gigante, fica num tamanho fixo elegante */
+        padding: 40px;
+    }
+
+    .input-info {
+        display: flex; 
+        justify-content: center;
+        gap: 5px;
+       
+    }
+}
+
+@media (max-width: 480px) {
+    input{
+        width: 30vw;
+    }
+
+    #resultado-dieta {
+        width: 95%; 
+        padding: 20px;
+        
+        
+    }
+
+    .section-active h1 {
+        font-size: 20px; 
+    }
+    
+    .section-active p {
+        font-size: 0.9rem;
+    }
+    
+}
